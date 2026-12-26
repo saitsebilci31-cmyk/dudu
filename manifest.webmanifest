@@ -1,0 +1,20 @@
+{
+  "name": "Düdük: Basketbol Hakemi",
+  "short_name": "Düdük",
+  "description": "Basketbol hakemi kariyer oyunu. Pozisyonu izle, doğru kararı ver.",
+  "lang": "tr",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#150a24",
+  "theme_color": "#150a24",
+  "categories": ["games","sports"],
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icons/maskable-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},
+    {"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
